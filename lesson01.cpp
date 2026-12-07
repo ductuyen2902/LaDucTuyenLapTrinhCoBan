@@ -25,6 +25,6 @@ int main()
       cout<<"\na * b = " << a * b;
        cout<<"\na / b = " << a / b;
         cout<<"\na \% b = " << a % b;
-    
+    return 0;
 }
 
