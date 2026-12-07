@@ -14,7 +14,15 @@ int main()
     string s1 = "xin chao";
     string s2("C++");
     string s3 = {'H', 'T', 'M', 'L'};
-    string s4 = s1 + ' ' + s2;
+    string s4 = s1 + ' ' + s3;
     cout << s4;
+    // do dai` chuoi
+    cout<<"\nLength: "<<s4.length();
+    string s5 = "MAX";
+    cout<<s5[0];
+    cout<<"\nten cua ban: ";
+    string name ;
+    getline(cin, name);
+    cout<<"lo^ em"<<" "<<name;
     return 0;
 }
