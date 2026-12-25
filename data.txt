@@ -1,0 +1,4 @@
+aloalo; 20-04 ; 9
+okeoke; 20-04 ; 0
+bleble; 20-04 ; 2
+LaDucZen;CNTT 20-04;9.9999999
